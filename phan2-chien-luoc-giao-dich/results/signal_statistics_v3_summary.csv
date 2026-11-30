@@ -1,0 +1,7 @@
+﻿Signal_Source,Signal_Type,Count,Rate_Pct
+MA_Signal,BUY,91,1.18
+MA_Signal,HOLD,7504,97.64
+MA_Signal,SELL,90,1.17
+RSI_Signal,BUY,666,8.67
+RSI_Signal,HOLD,5616,73.08
+RSI_Signal,SELL,1403,18.26

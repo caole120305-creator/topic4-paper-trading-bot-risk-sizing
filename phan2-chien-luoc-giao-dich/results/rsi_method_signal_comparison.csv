@@ -1,0 +1,7 @@
+Period,Method,Sessions,RSI Below 30,RSI Above 70,BUY Signals,SELL Signals,HOLD Signals
+Train,Cutler,742,56,146,56,146,540
+Train,Wilder,742,7,74,7,74,661
+Test,Cutler,972,101,190,101,190,681
+Test,Wilder,972,27,100,27,100,845
+Full,Cutler,1714,157,336,157,336,1221
+Full,Wilder,1714,34,174,34,174,1506

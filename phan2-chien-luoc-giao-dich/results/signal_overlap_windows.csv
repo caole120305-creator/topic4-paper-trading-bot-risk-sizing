@@ -1,0 +1,4 @@
+﻿Window,Total_MA_Events,MA_BUY_Events,MA_SELL_Events,Matched_Same_Direction,Matched_BUY,Matched_SELL,Overlap_Rate_Pct,BUY_Overlap_Rate_Pct,SELL_Overlap_Rate_Pct,Opposite_Direction_Events
+3,41,21,20,0,0,0,0.0,0.0,0.0,22
+5,41,21,20,1,1,0,2.44,4.76,0.0,26
+6,41,21,20,1,1,0,2.44,4.76,0.0,26

@@ -1,0 +1,7 @@
+﻿Signal_Source,Signal_Type,Count
+MA_Signal,BUY,21
+MA_Signal,SELL,20
+MA_Signal,HOLD,1638
+RSI_Signal,BUY,154
+RSI_Signal,SELL,334
+RSI_Signal,HOLD,1191

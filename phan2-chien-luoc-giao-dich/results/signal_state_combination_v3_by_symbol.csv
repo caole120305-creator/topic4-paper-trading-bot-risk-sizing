@@ -1,0 +1,6 @@
+﻿Symbol,Valid_Sessions,MA_Bullish_RSI_Oversold,MA_Bearish_RSI_Overbought,Combined_State_Total,BUY_State_Rate_Pct,SELL_State_Rate_Pct,Combined_State_Rate_Pct
+AAPL,1537,78,71,149,5.07,4.62,9.69
+TSLA,1537,48,55,103,3.12,3.58,6.7
+NVDA,1537,38,55,93,2.47,3.58,6.05
+GOOGL,1537,47,52,99,3.06,3.38,6.44
+MSFT,1537,55,53,108,3.58,3.45,7.03

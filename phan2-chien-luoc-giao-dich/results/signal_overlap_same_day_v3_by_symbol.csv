@@ -1,0 +1,6 @@
+﻿Symbol,Total_Sessions,Total_MA_Events,Agree_BUY,Agree_SELL,Conflict_BUY,Conflict_SELL,Agree_Total,Conflict_Total,No_Overlap,Agree_Rate_Pct,Conflict_Rate_Pct,No_Overlap_Rate_Pct
+AAPL,1537,41,0,0,10,6,0,16,25,0.0,39.02,60.98
+TSLA,1537,34,0,1,7,8,1,15,18,2.94,44.12,52.94
+NVDA,1537,37,0,0,9,3,0,12,25,0.0,32.43,67.57
+GOOGL,1537,34,0,0,3,8,0,11,23,0.0,32.35,67.65
+MSFT,1537,35,0,0,10,6,0,16,19,0.0,45.71,54.29

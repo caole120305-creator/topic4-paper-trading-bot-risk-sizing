@@ -1,0 +1,11 @@
+﻿Symbol,Window_Plus_Minus,Total_MA_Events,Agree_BUY,Agree_SELL,Agree_Any_Total,Conflict_BUY,Conflict_SELL,Conflict_Any_Total,Agree_Only,Conflict_Only,Both_Agree_And_Conflict,No_Overlap,Agree_Only_Rate_Pct,Conflict_Only_Rate_Pct,Both_Rate_Pct,No_Overlap_Rate_Pct
+AAPL,3,41,2,1,3,14,11,25,3,25,0,13,7.32,60.98,0.0,31.71
+AAPL,5,41,2,3,5,15,13,28,4,27,1,9,9.76,65.85,2.44,21.95
+TSLA,3,34,1,1,2,11,11,22,2,22,0,10,5.88,64.71,0.0,29.41
+TSLA,5,34,1,2,3,12,12,24,3,24,0,7,8.82,70.59,0.0,20.59
+NVDA,3,37,1,1,2,12,5,17,2,17,0,18,5.41,45.95,0.0,48.65
+NVDA,5,37,1,3,4,13,7,20,3,19,1,14,8.11,51.35,2.7,37.84
+GOOGL,3,34,2,0,2,11,11,22,2,22,0,10,5.88,64.71,0.0,29.41
+GOOGL,5,34,2,0,2,12,13,25,2,25,0,7,5.88,73.53,0.0,20.59
+MSFT,3,35,0,1,1,13,9,22,1,22,0,12,2.86,62.86,0.0,34.29
+MSFT,5,35,0,1,1,14,10,24,1,24,0,10,2.86,68.57,0.0,28.57
