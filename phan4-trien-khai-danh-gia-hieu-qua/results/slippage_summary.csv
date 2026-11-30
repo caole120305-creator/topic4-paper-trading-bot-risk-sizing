@@ -1,0 +1,4 @@
+one_way_slippage_pct,number_of_signals,assumed_order_qty,hypothetical_traded_notional,estimated_slippage_cost
+0.0,2,1,508.92499999999995,0.0
+0.05,2,1,508.92499999999995,0.2544625
+0.1,2,1,508.92499999999995,0.508925

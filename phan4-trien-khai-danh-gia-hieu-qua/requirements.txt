@@ -1,0 +1,6 @@
+alpaca-py>=0.42.0
+pandas>=2.2.0
+numpy>=1.26.0
+yfinance>=0.2.50
+matplotlib>=3.8.0
+python-dotenv>=1.0.1

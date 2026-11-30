@@ -1,0 +1,3 @@
+timestamp_utc,symbol,signal,close_price,ma_fast,ma_slow,rsi,trading_date,assumed_qty,reference_notional,assumption
+2026-11-17 08:30:27.130289+00:00,AAPL,BUY,352.78,346.713,339.72860000000003,56.88662533432199,2026-11-17,1,352.78,Gia dinh moi tin hieu BUY/SELL la mot lenh mot chieu; chua xac nhan lenh duoc khop
+2026-11-17 08:30:27.805942+00:00,NVDA,SELL,156.145,195.642,213.1764,22.71055094533888,2026-11-17,1,156.145,Gia dinh moi tin hieu BUY/SELL la mot lenh mot chieu; chua xac nhan lenh duoc khop

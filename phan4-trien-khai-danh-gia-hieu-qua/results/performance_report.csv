@@ -1,0 +1,2 @@
+starting_equity,ending_equity,total_return_pct,sharpe_ratio_estimate,maximum_drawdown_pct,return_to_max_drawdown,observations,return_observations
+100000.0,100000.0,0.0,,0.0,,2,1
