@@ -1,2 +1,2 @@
 # topic4-paper-trading-bot-risk-sizing
-Phần 3 đề tài 4: kiểm tra quản trị rủi ro và định cỡ vị thế của Paper Trading Bot (Alpaca API). Gồm code mô phỏng, kết quả CSV và hình minh họa.
+Đề tài 4: Phân tích và kiểm chứng Paper Trading Bot (Alpaca API). Bài tập nhóm, gồm code, dữ liệu kết quả và hình minh họa của các thành viên.
